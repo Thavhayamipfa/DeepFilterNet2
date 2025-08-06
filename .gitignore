@@ -1,0 +1,7 @@
+Raw MP3/
+Mp3 to Wave/
+Cleaned/
+
+venv/
+__pycache__/
+*.pyc
